@@ -1,0 +1,11 @@
+Feature,Importance
+tenure,0.05248991
+internet_service,0.08682981
+contract,0.6159852
+paperless_billing,0.039454687
+payment_method,0.052148953
+monthly_charges,0.04340217
+total_charges,0.032626715
+avg_charges_per_month,0.028926745
+charges_per_tenure,0.031056492
+is_long_term,0.01707926
